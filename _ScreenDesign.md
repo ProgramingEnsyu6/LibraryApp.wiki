@@ -1,1 +1,0 @@
-![](https://github.com/ProgramingEnsyu6/LibraryApp/wiki/images/ScreenDesign.png)
