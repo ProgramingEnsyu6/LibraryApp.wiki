@@ -1,3 +1,3 @@
-Welcome to the LibraryApp wiki!
+以下サイト内マップ
 
 * 画面デザイン[(ScreenDesign)](https://github.com/ProgramingEnsyu6/LibraryApp/wiki/ScreenDesign)
